@@ -1,0 +1,2 @@
+for(var e=document.querySelector("thead").rows[0].cells.length-1,o=document.querySelector("thead").rows[0],r=document.querySelector("thead").rows[0].cells[1].cloneNode(!0),l=document.querySelector("tbody").rows,t=0;t<l.length;t++){var c=l[t].cells[1].cloneNode(!0);l[t].insertBefore(c,l[t].cells[e])}var s=document.querySelector("tfoot").rows[0],n=document.querySelector("tfoot").rows[0].cells[1].cloneNode(!0);o.insertBefore(r,o.cells[e]),s.insertBefore(n,s.cells[e]);
+//# sourceMappingURL=index.177813d1.js.map
